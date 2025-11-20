@@ -1,0 +1,9 @@
+{
+  "name": "shakewellagency/melbourne-superfly-menu",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "classmap": [
+      "."
+    ]
+  }
+}
