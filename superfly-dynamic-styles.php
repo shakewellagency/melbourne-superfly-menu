@@ -992,7 +992,7 @@ $shift = ((int) $options['sf_icon_size']) + 28 + 12;
 
         .sfm-navicon-button:after {
         display: block;
-        content: "<?php echo esc_html( _e( $options['sf_label_text_field'] ), 'superfly-menu' ); ?>";
+        content: "<?php echo esc_html__( $options['sf_label_text_field'], 'superfly-menu' ); ?>";
         line-height: 18px;
         font-size: 12px;
         font-weight: <?php echo $weight; ?>;
