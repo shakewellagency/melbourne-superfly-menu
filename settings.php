@@ -638,42 +638,42 @@ function sf_display_str() {
 		<input id='sf_display' name='sf_options[sf_display]' type='hidden' value='<?php echo $options['sf_display']?>' />
 	<div class='loc_popup'>
 		<p>
-			<label for="sf_user_status"><?php esc_html( _e('Show Superfly menu for:', 'superfly-menu') )?></label>
+			<label for="sf_user_status"><?php esc_html_e('Show Superfly menu for:', 'superfly-menu')?></label>
 			<select name="display_user_status" id="sf_user_status" class="widefat">
-				<option value="everyone" <?php echo selected( $user_opts->user->everyone, '1' ) ?>><?php esc_html(_e('Everyone', 'superfly-menu') )?></option>
-				<option value="loggedout" <?php echo selected( $user_opts->user->loggedout, '1' ) ?>><?php esc_html( _e('Logged-out users', 'superfly-menu') )?></option>
-				<option value="loggedin" <?php echo selected( $user_opts->user->loggedin, '1' ) ?>><?php esc_html( _e('Logged-in users', 'superfly-menu') )?></option>
+				<option value="everyone" <?php echo selected( $user_opts->user->everyone, '1' ) ?>><?php esc_html_e('Everyone', 'superfly-menu')?></option>
+				<option value="loggedout" <?php echo selected( $user_opts->user->loggedout, '1' ) ?>><?php esc_html_e('Logged-out users', 'superfly-menu')?></option>
+				<option value="loggedin" <?php echo selected( $user_opts->user->loggedin, '1' ) ?>><?php esc_html_e('Logged-in users', 'superfly-menu')?></option>
 			</select>
 		</p>
 
 		<p>
-			<label for="sf_display_desktop"><?php esc_html(_e('Show on desktops:', 'superfly-menu')) ?></label>
+			<label for="sf_display_desktop"><?php esc_html_e('Show on desktops:', 'superfly-menu') ?></label>
 			<select name="display_desktop" id="sf_display_desktop" class="widefat">
-				<option value="yes" <?php echo selected( $user_opts->desktop->yes, '1' ) ?>><?php esc_html(_e('Show', 'superfly-menu')) ?></option>
-				<option value="no" <?php echo selected( $user_opts->desktop->no, '1' ) ?>><?php esc_html(_e('Don\'t show', 'superfly-menu')) ?></option>
+				<option value="yes" <?php echo selected( $user_opts->desktop->yes, '1' ) ?>><?php esc_html_e('Show', 'superfly-menu') ?></option>
+				<option value="no" <?php echo selected( $user_opts->desktop->no, '1' ) ?>><?php esc_html_e('Don\'t show', 'superfly-menu') ?></option>
 			</select>
 		</p>
 
 		<p>
-			<label for="sf_display_mobile"><?php esc_html(_e('Show on mobiles:', 'superfly-menu')) ?></label>
+			<label for="sf_display_mobile"><?php esc_html_e('Show on mobiles:', 'superfly-menu') ?></label>
 			<select name="display_mobile" id="sf_display_mobile" class="widefat">
-				<option value="yes" <?php echo selected( $user_opts->mobile->yes, '1' ) ?>><?php esc_html(_e('Show', 'superfly-menu') )?></option>
-				<option value="no" <?php echo selected( $user_opts->mobile->no, '1' ) ?>><?php esc_html(_e('Don\'t show', 'superfly-menu')) ?></option>
+				<option value="yes" <?php echo selected( $user_opts->mobile->yes, '1' ) ?>><?php esc_html_e('Show', 'superfly-menu')?></option>
+				<option value="no" <?php echo selected( $user_opts->mobile->no, '1' ) ?>><?php esc_html_e('Don\'t show', 'superfly-menu') ?></option>
 			</select>
 		</p>
 
 		<p style="margin-top: 20px">
-			<label style="margin-bottom: 5px !important;display: inline-block;" for="sf_user_status"><?php esc_html(_e('Hide on checked pages:', 'superfly-menu')) ?></label>
+			<label style="margin-bottom: 5px !important;display: inline-block;" for="sf_user_status"><?php esc_html_e('Hide on checked pages:', 'superfly-menu') ?></label>
 
 			<!--<select name="display_rule" id="display_rule" class="widefat">
-				<option value="exclude" <?php /*echo selected( $user_opts->rule->exclude, '1' ) */?>><?php /*esc_html(_e('Hide on checked pages', 'superfly-menu')) */?></option>
-				<option value="include" <?php /*echo selected( $user_opts->rule->include, '1' ) */?>><?php /*esc_html(_e('Show on checked pages', 'superfly-menu'))*/?></option>
+				<option value="exclude" <?php /*echo selected( $user_opts->rule->exclude, '1' ) */?>><?php /*esc_html_e('Hide on checked pages', 'superfly-menu') */?></option>
+				<option value="include" <?php /*echo selected( $user_opts->rule->include, '1' ) */?>><?php /*esc_html_e('Show on checked pages', 'superfly-menu')*/?></option>
 			</select>-->
 		</p>
 
 		<div style="height:190px; overflow:auto; border:1px solid #dfdfdf; padding:5px; box-sizing:border-box;margin-bottom:5px;">
 			<div class="dw_pages_wrap">
-			<h4 class="dw_toggle" style="cursor:pointer;margin-top:0;"><?php esc_html(_e('Default WP pages', 'superfly-menu')) ?></h4>
+			<h4 class="dw_toggle" style="cursor:pointer;margin-top:0;"><?php esc_html_e('Default WP pages', 'superfly-menu') ?></h4>
 			<div class="dw_collapse">
 				<?php foreach ($locations->wp_pages as $key => $label){
 					?>
@@ -684,7 +684,7 @@ function sf_display_str() {
 				?>
 			</div>
 
-			<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html(_e('Pages')) ?></h4>
+			<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html_e('Pages') ?></h4>
 			<div class="dw_collapse">
 				<?php foreach ( $locations->pages as $page ) {
 					//$instance['page-'. $page->ID] = isset($instance['page-'. $page->ID]) ? $instance['page-'. $page->ID] : false;
@@ -714,7 +714,7 @@ function sf_display_str() {
 			</div>
 
 			<?php if ( !empty($locations->cposts) ) { ?>
-				<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html(_e('Custom Post Types', 'superfly-menu') )?> +/-</h4>
+				<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html_e('Custom Post Types', 'superfly-menu')?> +/-</h4>
 				<div class="dw_collapse">
 					<?php foreach ( $locations->cposts as $post_key => $custom_post ) {
 						?>
@@ -726,7 +726,7 @@ function sf_display_str() {
 					} ?>
 				</div>
 
-				<!--<h4 class="dw_toggle" style="cursor:pointer;"><?php /*esc_html(_e('Custom Post Type Archives', 'superfly-menu')) */?> +/-</h4>
+				<!--<h4 class="dw_toggle" style="cursor:pointer;"><?php /*esc_html_e('Custom Post Type Archives', 'superfly-menu') */?> +/-</h4>
 				<div class="dw_collapse">
 					<?php /*foreach ( $this->cposts as $post_key => $custom_post ) {
 						if ( !$custom_post->has_archive ) {
@@ -736,12 +736,12 @@ function sf_display_str() {
 						$instance['type-'. $post_key .'-archive'] = isset($instance['type-'. $post_key .'-archive']) ? $instance['type-'. $post_key .'-archive'] : false;
 						*/?>
 						<p><input class="checkbox" type="checkbox" <?php /*checked($instance['type-'. $post_key.'-archive'], true) */?> id="<?php /*echo $widget->get_field_id('type-'. $post_key .'-archive'); */?>" name="<?php /*echo $widget->get_field_name('type-'. $post_key .'-archive'); */?>" />
-							<label for="<?php /*echo $widget->get_field_id('type-'. $post_key .'-archive'); */?>"><?php /*echo stripslashes($custom_post->labels->name) */?> <?php /*esc_html(_e('Archive', 'superfly-menu')) */?></label></p>
+							<label for="<?php /*echo $widget->get_field_id('type-'. $post_key .'-archive'); */?>"><?php /*echo stripslashes($custom_post->labels->name) */?> <?php /*esc_html_e('Archive', 'superfly-menu') */?></label></p>
 					<?php /*} */?>
 				</div>-->
 			<?php } ?>
 
-			<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html(_e('Categories')) ?></h4>
+			<h4 class="dw_toggle" style="cursor:pointer;"><?php esc_html_e('Categories') ?></h4>
 			<div class="dw_collapse">
 				<?php foreach ( $locations->cats as $cat ) {
 					$catid = $cat->cat_ID;
@@ -755,7 +755,7 @@ function sf_display_str() {
 			</div>
 
 			<?php /*if ( !empty($this->taxes) ) { */?><!--
-				<h4 class="dw_toggle" style="cursor:pointer;"><?php /*esc_html(_e('Taxonomies', 'superfly-menu') )*/?> +/-</h4>
+				<h4 class="dw_toggle" style="cursor:pointer;"><?php /*esc_html_e('Taxonomies', 'superfly-menu')*/?> +/-</h4>
 				<div class="dw_collapse">
 					<?php /*foreach ( $this->taxes as $tax ) {
 						$instance['tax-'. $tax] = isset($instance['tax-'. $tax]) ? $instance['tax-'. $tax] : false;
@@ -770,7 +770,7 @@ function sf_display_str() {
 			--><?php /*} */?>
 
 			<?php if ( !empty($locations->langs) ) { ?>
-				<h4 class="dw_toggle" style="cursor:pointer;" class="rule_lang"><?php esc_html(_e('Languages', 'superfly-menu')) ?></h4>
+				<h4 class="dw_toggle" style="cursor:pointer;" class="rule_lang"><?php esc_html_e('Languages', 'superfly-menu') ?></h4>
 				<div class="dw_collapse"  class="rule_lang">
 					<?php foreach ( $locations->langs as $lang ) {
 						$key = $lang['language_code'];
@@ -788,7 +788,7 @@ function sf_display_str() {
 
 
 
-			<p class="display_ids_wrap"><label for="display_ids"><?php esc_html(_e('Comma Separated list of IDs of posts not listed above', 'superfly-menu')) ?>:</label>
+			<p class="display_ids_wrap"><label for="display_ids"><?php esc_html_e('Comma Separated list of IDs of posts not listed above', 'superfly-menu') ?>:</label>
 				<input type="text" value="<?php echo implode(",", $user_opts->location->ids); ?>" name="display_ids" id="display_ids" />
 			</p>
 			</div>
